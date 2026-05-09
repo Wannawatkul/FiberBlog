@@ -1,0 +1,7 @@
+*.log
+*.go.mod
+*.go.sum
+*.node_modules
+*.package.json
+*.package-lock.json
+*.env
